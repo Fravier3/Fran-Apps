@@ -1,1 +1,3 @@
 Fran Apps 2.0 · 18 dic 2026. Pages desde la raíz de main. Catálogo público de 28 fichas, favoritos v1, filtro por respuesta HEAD, consulta de Pages y fecha del último push público a petición. Las comprobaciones son manuales y se ejecutan únicamente en el navegador. No incluir claves ni repos privados. Mantener index y catalog juntos. Aumentar versión del shell al editar. Un error HTTP no demuestra que la app esté caída.
+
+Caché v7. Las 28 imágenes se sirven desde icons/apps y se precargan al instalar. Al añadir una tarjeta verificar que existe su archivo local, que index.html y catalog.json apuntan a él y que se incluye en SHELL.
