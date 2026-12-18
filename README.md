@@ -1,5 +1,5 @@
 # Fran Apps
- Actualización 2.0 · 18 diciembre 2026. Consultar ESTADO.md para el catálogo actual de 29 aplicaciones y las comprobaciones HTTP.
+ Actualización 2.0 · 18 diciembre 2026. Consultar ESTADO.md para el catálogo actual de 28 aplicaciones y las comprobaciones HTTP.
 
 Centro personal de aplicaciones de Fravier3. Publicado en https://fravier3.github.io/Fran-Apps/ mediante GitHub Pages, rama `main`, carpeta raíz.
 

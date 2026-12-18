@@ -98,7 +98,7 @@ discover.ontoggle=async()=>{
  const rows=await r.json();found.textContent='';
  for(const card of cards){const item=rows.find(x=>x.name===card.dataset.id);if(!item?.pushed_at)continue;const detail=document.createElement("small");detail.textContent="Código · "+new Date(item.pushed_at).toLocaleDateString("es-PR");card.querySelector(".app-link p").append(document.createElement("br"),detail)}
  for(const repo of rows){
-  if(!repo.has_pages||repo.name==='Fran-Apps'||!/^[-.\w]+$/.test(repo.name)||cards.some(c=>c.dataset.id===repo.name))continue;
+  if(!repo.has_pages||['fran-apps','usuariosfran-p-ex','pulsoinfra','userplex'].includes(repo.name.toLowerCase())||!/^[-.\w]+$/.test(repo.name)||cards.some(c=>c.dataset.id===repo.name))continue;
   const a=document.createElement('a');a.href='https://fravier3.github.io/'+repo.name+'/';a.textContent=repo.name+' ↗';a.target='_blank';a.rel='noopener';found.append(a);
  }
  if(!found.children.length)found.textContent='No se encontraron otras páginas públicas.';
