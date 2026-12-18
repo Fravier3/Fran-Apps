@@ -1,10 +1,9 @@
 {
-  "updated": "2026-10-26",
+  "updated": "2026-12-18",
   "apps": [
     {
       "repo": "RadioFran",
       "url": "https://fravier3.github.io/RadioFran/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/RadioFran/assets/icon-192.png",
       "name": "RadioFran",
@@ -14,7 +13,6 @@
     {
       "repo": "coquidoku",
       "url": "https://fravier3.github.io/coquidoku/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/coquidoku/assets/icon-192.png",
       "name": "Coquídoku",
@@ -24,7 +22,6 @@
     {
       "repo": "Peseteando",
       "url": "https://fravier3.github.io/Peseteando/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/Peseteando/assets/icon-v2-192.png",
       "name": "Peseteando PR",
@@ -34,7 +31,6 @@
     {
       "repo": "FechasD-F",
       "url": "https://fravier3.github.io/FechasD-F/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/FechasD-F/icons/1.3.1-d117d38c73/icon-192.png",
       "name": "Fran & Diana",
@@ -44,7 +40,6 @@
     {
       "repo": "efectos-sonido",
       "url": "https://fravier3.github.io/efectos-sonido/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/efectos-sonido/icons/icon-192.png",
       "name": "Sonidos",
@@ -54,7 +49,6 @@
     {
       "repo": "UsuariosFran-p-ex",
       "url": "https://fravier3.github.io/UsuariosFran-p-ex/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/UsuariosFran-p-ex/icon-192.png",
       "name": "UserPlex",
@@ -64,7 +58,6 @@
     {
       "repo": "convertidor-cop-usd",
       "url": "https://fravier3.github.io/convertidor-cop-usd/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/convertidor-cop-usd/icon.png",
       "name": "Conversor",
@@ -74,7 +67,6 @@
     {
       "repo": "pdf-signer-pro",
       "url": "https://fravier3.github.io/pdf-signer-pro/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/pdf-signer-pro/icons/icon-192.png",
       "name": "PDF Pro",
@@ -84,7 +76,6 @@
     {
       "repo": "Finanzas",
       "url": "https://fravier3.github.io/Finanzas/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/Finanzas/icon-192.png",
       "name": "Finanzas",
@@ -94,7 +85,6 @@
     {
       "repo": "Editor-HTML",
       "url": "https://fravier3.github.io/Editor-HTML/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/Editor-HTML/icons/icon-192.png?v=20261004-6",
       "name": "Editor HTML",
@@ -104,7 +94,6 @@
     {
       "repo": "Fran-TV-PR",
       "url": "https://fravier3.github.io/Fran-TV-PR/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/Fran-TV-PR/icon.png",
       "name": "Fran TV",
@@ -114,7 +103,6 @@
     {
       "repo": "JuegoPao",
       "url": "https://fravier3.github.io/JuegoPao/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/JuegoPao/icons/moto-192.png",
       "name": "Juego Pao",
@@ -124,7 +112,6 @@
     {
       "repo": "ConteoRegresivo",
       "url": "https://fravier3.github.io/ConteoRegresivo/",
-      "status": 200,
       "title": "",
       "icon": "./icons/apps/countdown.webp",
       "name": "Cuenta atrás",
@@ -135,7 +122,6 @@
     {
       "repo": "Puerto-Rico",
       "url": "https://fravier3.github.io/Puerto-Rico/",
-      "status": 200,
       "title": "",
       "icon": "./icons/apps/puerto-rico.webp",
       "name": "Puerto Rico",
@@ -146,7 +132,6 @@
     {
       "repo": "DesarrollosFran",
       "url": "https://fravier3.github.io/DesarrollosFran/",
-      "status": 200,
       "title": "",
       "icon": "./icons/apps/miami.webp",
       "name": "Miami Quiz",
@@ -157,7 +142,6 @@
     {
       "repo": "QA-Tester",
       "url": "https://fravier3.github.io/QA-Tester/",
-      "status": 200,
       "title": "",
       "icon": "./icons/apps/qa-tester.webp",
       "name": "QA Tester",
@@ -168,12 +152,95 @@
     {
       "repo": "mascota",
       "url": "https://fravier3.github.io/mascota/",
-      "status": 200,
       "title": "",
       "icon": "https://fravier3.github.io/mascota/icon-192.png",
       "name": "Mascota",
       "description": "Tu Huevito Digital.",
       "category": "Juegos"
+    },
+    {
+      "repo": "Cancionero",
+      "name": "Cancionero",
+      "url": "https://fravier3.github.io/Cancionero/",
+      "description": "Letras, lecturas y misas en vivo.",
+      "category": "Personal"
+    },
+    {
+      "repo": "BancoMovil",
+      "name": "Banco Móvil",
+      "url": "https://fravier3.github.io/BancoMovil/",
+      "description": "Pruebas de pantalla, red y tacto.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "3DPrint",
+      "name": "3DPrint",
+      "url": "https://fravier3.github.io/3DPrint/",
+      "description": "Modelos para tu impresora.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "Huellas-de-Jesus",
+      "name": "Huellas de Jesús",
+      "url": "https://fravier3.github.io/Huellas-de-Jesus/",
+      "description": "Explora las 35 estampas del camino.",
+      "category": "Personal"
+    },
+    {
+      "repo": "PfknR",
+      "name": "PFknR",
+      "url": "https://fravier3.github.io/PfknR/",
+      "description": "Relieve, pueblos y rutas de Puerto Rico.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "Espotifay",
+      "name": "Espotifay",
+      "url": "https://fravier3.github.io/Espotifay/",
+      "description": "Tu biblioteca musical.",
+      "category": "Entretenimiento"
+    },
+    {
+      "repo": "MiMusica",
+      "name": "Mi Música",
+      "url": "https://fravier3.github.io/MiMusica/",
+      "description": "Escucha por género.",
+      "category": "Entretenimiento"
+    },
+    {
+      "repo": "Escanercillo",
+      "name": "Escanercillo",
+      "url": "https://fravier3.github.io/Escanercillo/",
+      "description": "Documentos y escaneo.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "Diseno3D",
+      "name": "Diseño 3D",
+      "url": "https://fravier3.github.io/Diseno3D/",
+      "description": "Herramientas de diseño.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "navajaSuiza",
+      "name": "Navaja Suiza",
+      "url": "https://fravier3.github.io/navajaSuiza/",
+      "description": "Utilidades para el día a día.",
+      "category": "Herramientas"
+    },
+    {
+      "repo": "MiCredito",
+      "name": "Mi Crédito",
+      "url": "https://fravier3.github.io/MiCredito/",
+      "description": "Seguimiento de crédito.",
+      "category": "Personal"
+    },
+    {
+      "repo": "AlertCenter",
+      "name": "Alert Center",
+      "url": "https://fravier3.github.io/AlertCenter/",
+      "description": "Centro de alertas.",
+      "category": "Herramientas"
     }
   ],
   "repositoriesWithoutWeb": [
